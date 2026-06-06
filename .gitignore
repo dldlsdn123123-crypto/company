@@ -1,0 +1,18 @@
+env/
+.env
+.env.*
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+*.log
+runs/
+second brain/
+vaults/
+creators/
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.mp4
